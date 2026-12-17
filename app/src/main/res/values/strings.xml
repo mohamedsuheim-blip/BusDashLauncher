@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">لانشر الباص</string>
+    <string name="admin_description">السماح للانشر بقفل الشاشة تلقائياً عند فصل الكونتاكت/الشاحن.</string>
+</resources>
